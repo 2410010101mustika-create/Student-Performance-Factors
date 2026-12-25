@@ -1,0 +1,125 @@
+{
+  "model_name": "Ridge Regression",
+  "python_version": "3.13.16",
+  "sklearn_version": "1.6.1",
+  "metrics": {
+    "MAE": 0.41036210305799264,
+    "RMSE": 1.5178296003987404,
+    "R2": 0.8257888279270529
+  },
+  "columns": [
+    "Hours_Studied",
+    "Attendance",
+    "Parental_Involvement",
+    "Access_to_Resources",
+    "Extracurricular_Activities",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Motivation_Level",
+    "Internet_Access",
+    "Tutoring_Sessions",
+    "Family_Income",
+    "Teacher_Quality",
+    "School_Type",
+    "Peer_Influence",
+    "Physical_Activity",
+    "Learning_Disabilities",
+    "Parental_Education_Level",
+    "Distance_from_Home",
+    "Gender"
+  ],
+  "numeric": {
+    "Hours_Studied": [
+      1,
+      44,
+      20
+    ],
+    "Attendance": [
+      60,
+      100,
+      80
+    ],
+    "Sleep_Hours": [
+      4,
+      10,
+      7
+    ],
+    "Previous_Scores": [
+      50,
+      100,
+      75
+    ],
+    "Tutoring_Sessions": [
+      0,
+      8,
+      1
+    ],
+    "Physical_Activity": [
+      0,
+      6,
+      3
+    ]
+  },
+  "categorical": {
+    "Parental_Involvement": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Access_to_Resources": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Motivation_Level": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Family_Income": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Teacher_Quality": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Peer_Influence": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "Parental_Education_Level": [
+      "High School",
+      "College",
+      "Postgraduate"
+    ],
+    "Distance_from_Home": [
+      "Near",
+      "Moderate",
+      "Far"
+    ],
+    "Extracurricular_Activities": [
+      "No",
+      "Yes"
+    ],
+    "Internet_Access": [
+      "No",
+      "Yes"
+    ],
+    "School_Type": [
+      "Private",
+      "Public"
+    ],
+    "Learning_Disabilities": [
+      "No",
+      "Yes"
+    ],
+    "Gender": [
+      "Female",
+      "Male"
+    ]
+  }
+}
